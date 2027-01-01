@@ -1,0 +1,10 @@
+
+Date,Station,State,RainfallMm,TempC
+2026-11-01,Subang,Selangor,42.5,31.2
+2026-11-01,Kuching,Sarawak,88.0,29.5
+2026-11-01,Kota Bharu,Kelantan,120.4,27.8
+2026-11-02,Subang,Selangor,0.0,33.6
+2026-11-02,Kuching,Sarawak,error,28.9
+2026-11-02,Kota Bharu,Kelantan,156.2,26.4
+2026-11-03,Sepang,Selangor,15.5,32.3
+2026-11-03,Kuching,Sarawak,61.3,30.1
